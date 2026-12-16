@@ -1,0 +1,22 @@
+# Web app
+Flask==3.1.1
+
+# Classical NLP (Layer 1)
+nltk==3.9.1
+python-Levenshtein==0.27.1
+symspellpy==6.9.0
+jellyfish==1.2.0
+numpy==2.0.2
+pandas==2.3.0
+
+# Neural correction (Layer 2)
+# T5 corrector runs on PyTorch; the Keras seq2seq corrector runs on TensorFlow.
+transformers==4.52.4
+torch==2.7.1
+tensorflow>=2.10.0
+
+# Used by the live smoke-test scripts in tests/
+requests==2.32.4
+
+# Test runner
+pytest==8.4.1

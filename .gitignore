@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Test / tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment / secrets
+.env
+*.key
+
+# OS
+.DS_Store
+
+# IDE / AI-assistant config
+.vscode/
+.idea/
+.cursor/
+.roo/
+.taskmaster/
+
+# Large artifacts not tracked in this repo
+# (Stanford CoreNLP distribution and trained neural weights are downloaded separately — see README)
+stanford-corenlp-*/
+models/*.h5
+models/*.keras
+models/**/*.safetensors
+models/**/*.bin
+
+# Raw training corpora (see README for the dataset list)
+data/
